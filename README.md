@@ -1,5 +1,7 @@
 # Production Personal Portfolio & Admin Platform
 
+**Live Deployed Application:** [https://portfolio-eosin-tau-67.vercel.app](https://portfolio-eosin-tau-67.vercel.app)
+
 A database-backed, responsive personal portfolio web application built with **Next.js App Router**, **TypeScript**, **Tailwind CSS**, **Drizzle ORM (SQLite / Turso LibSQL)**, and **JWT session authentication**.
 
 ---
